@@ -1,0 +1,31 @@
+.person-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: calc(52px + env(safe-area-inset-top)) 16px 12px;
+  background: var(--surface-raised);
+  border-bottom: 1px solid var(--line);
+}
+
+.person-header__text {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.person-header__name {
+  font-size: 16px;
+  line-height: 21px;
+  font-weight: 700;
+}
+
+.person-header__sub {
+  font-size: 12px;
+  line-height: 16px;
+  color: var(--ink-muted);
+}

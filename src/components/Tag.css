@@ -1,0 +1,20 @@
+.tag {
+  display: inline-flex;
+  align-items: center;
+  flex: none;
+  border-radius: var(--radius-pill);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.tag--xs { padding: 3px 8px; font-size: 11px; line-height: 14px; }
+.tag--sm { padding: 4px 10px; font-size: 11px; line-height: 14px; }
+.tag--md { padding: 5px 12px; font-size: 12px; line-height: 16px; }
+
+.tag--sea { background: var(--sea-soft); color: var(--sea-deep); }
+.tag--mango { background: var(--mango-soft); color: var(--mango-deep); }
+.tag--ink { background: var(--ink); color: var(--surface); }
+.tag--outline { border: 1px solid var(--line); color: var(--ink-muted); }
+.tag--raised-sea { background: var(--surface-raised); color: var(--sea-deep); }
+.tag--raised-mango { background: var(--surface-raised); color: var(--mango-deep); }
+.tag--muted { background: var(--surface-placeholder); color: var(--ink-muted); }

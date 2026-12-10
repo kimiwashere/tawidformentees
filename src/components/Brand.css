@@ -1,0 +1,11 @@
+.lockup {
+  display: inline-flex;
+  align-items: center;
+}
+
+.lockup__word {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1;
+}

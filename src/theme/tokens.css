@@ -1,0 +1,67 @@
+/*
+ * Tawid design tokens.
+ * Source: the Tawid design system (tokens.json). The app is light-only:
+ * it ignores the OS dark setting. The system's dark values are in tokens.json if needed later.
+ */
+:root {
+  color-scheme: light;
+
+  /* Color — from tokens.json */
+  --surface: #faf6ef;
+  --surface-raised: #ffffff;
+  --ink: #12262b;
+  --ink-muted: #5b6b6e;
+  --line: #e6dfd3;
+  --sea: #0f6e6e;
+  --on-sea: #ffffff;
+  --sea-soft: #ddefec;
+  --sea-deep: #0b5c5c;
+  --mango: #f4a93b;
+  --mango-soft: #fdefd3;
+  --mango-deep: #8a5a12;
+  --coral: #c23f27;
+  --focus-ring: var(--sea);
+
+  /* Color — derived shades the screens use (not separate brand colours) */
+  --line-strong: #cfc6b8; /* empty radio ring */
+  --surface-sunken: #f3eee5; /* disabled option */
+  --surface-placeholder: #eae4d9; /* picture slots, disabled icon tile */
+  --surface-chip: #efe9df; /* "Today" separator */
+  --ink-faint: #b9b2a6; /* past calendar days */
+  --arc-on-sea: #13807f;
+  --arc-on-sea-2: #167978;
+  --arc-on-sea-soft: #bfe1dc;
+  --arc-on-mango-soft: #f6d9a3;
+  --arc-on-ink: #22404a;
+  --outline-on-sea: #3f8e8e;
+  --sea-brand: #0f6e6e; /* hero fills that stay deep sea in both themes */
+  --shell: #faf6ef; /* text on brand-sea / ink fills, both themes */
+  --night: #0e1f24;
+  --night-raised: #12262b;
+
+  /* Type */
+  --font-display: "Bricolage Grotesque", "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  /* Radius */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-card: 18px;
+  --radius-card-lg: 20px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+
+  /* Layout */
+  --screen-max: 430px;
+  --screen-pad: 20px;
+  --tabbar-h: 84px;
+}

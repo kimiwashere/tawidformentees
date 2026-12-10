@@ -1,0 +1,20 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  background: var(--surface-raised);
+  border: 1px solid var(--line);
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.card--md { border-radius: var(--radius-card); }
+.card--lg { border-radius: var(--radius-card-lg); }
+
+a.card {
+  transition: border-color 0.15s;
+}
+
+a.card:hover {
+  color: var(--ink);
+  border-color: var(--line-strong);
+}

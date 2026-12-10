@@ -1,0 +1,88 @@
+.info-list {
+  list-style: none;
+  margin: 0;
+  padding: 0 16px;
+  background: var(--surface-raised);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-card);
+}
+
+.info-list--dense {
+  padding-block: 4px;
+}
+
+.info-list__row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 0;
+}
+
+.info-list--dense .info-list__row {
+  gap: 12px;
+  padding: 12px 0;
+}
+
+.info-list__row + .info-list__row {
+  border-top: 1px solid var(--line);
+}
+
+.info-list__tile {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: var(--sea-soft);
+  color: var(--sea-deep);
+}
+
+.info-list--dense .info-list__tile {
+  width: 38px;
+  height: 38px;
+}
+
+.info-list__text {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.info-list--dense .info-list__text {
+  gap: 0;
+}
+
+.info-list__label {
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 500;
+  color: var(--ink-muted);
+}
+
+.info-list__primary {
+  font-size: 16px;
+  line-height: 21px;
+  font-weight: 600;
+}
+
+.info-list--dense .info-list__primary {
+  font-size: 15px;
+}
+
+.info-list__secondary {
+  font-size: 13px;
+  line-height: 18px;
+  color: var(--ink-muted);
+}
+
+.info-list__action {
+  padding: 10px 4px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--sea);
+  text-decoration: none;
+}

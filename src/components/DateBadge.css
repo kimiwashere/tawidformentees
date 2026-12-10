@@ -1,0 +1,45 @@
+.date-badge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: none;
+  background: #fff;
+  color: #12262b;
+  text-align: center;
+}
+
+.date-badge--md {
+  width: 56px;
+  padding: 8px 0;
+  border-radius: var(--radius-md);
+}
+
+.date-badge--sm {
+  width: 48px;
+  padding: 6px 0;
+  border-radius: 12px;
+}
+
+.date-badge__wd {
+  font-size: 11px;
+  line-height: 14px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: #c23f27;
+}
+
+.date-badge--sm .date-badge__wd {
+  font-size: 10px;
+}
+
+.date-badge__day {
+  font-family: var(--font-display);
+  font-size: 24px;
+  line-height: 26px;
+  font-weight: 700;
+}
+
+.date-badge--sm .date-badge__day {
+  font-size: 20px;
+  line-height: 22px;
+}

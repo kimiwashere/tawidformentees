@@ -1,0 +1,45 @@
+.tabbar {
+  position: sticky;
+  bottom: 0;
+  z-index: 10;
+  display: flex;
+  height: calc(var(--tabbar-h) + env(safe-area-inset-bottom));
+  padding: 0 8px calc(22px + env(safe-area-inset-bottom));
+  background: var(--surface-raised);
+  border-top: 1px solid var(--line);
+}
+
+.tabbar__item {
+  position: relative;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding-top: 10px;
+  font-size: 11px;
+  line-height: 14px;
+  font-weight: 500;
+  color: var(--ink-muted);
+  text-decoration: none;
+}
+
+.tabbar__item:hover {
+  color: var(--ink);
+}
+
+.tabbar__item.active,
+.tabbar__item.active:hover {
+  color: var(--sea);
+  font-weight: 700;
+}
+
+.tabbar__dot {
+  position: absolute;
+  top: 4px;
+  right: calc(50% - 20px);
+  width: 8px;
+  height: 8px;
+  border-radius: var(--radius-pill);
+  background: var(--mango);
+}

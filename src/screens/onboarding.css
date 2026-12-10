@@ -1,0 +1,129 @@
+/* Welcome */
+.welcome {
+  position: relative;
+  overflow: hidden;
+}
+
+.welcome__arc {
+  position: absolute;
+  left: 0;
+  top: 150px;
+  width: 100%;
+  height: auto;
+  pointer-events: none;
+}
+
+.welcome__copy {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.welcome__title {
+  font-family: var(--font-display);
+  font-size: 46px;
+  line-height: 48px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.welcome__lede {
+  font-size: 17px;
+  line-height: 26px;
+  color: #ddefec;
+}
+
+.welcome__actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+/* Step screens */
+.step-intro {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Confirm */
+.confirm__lede {
+  margin: 0 0 20px;
+  font-size: 17px;
+  line-height: 26px;
+  color: var(--ink-muted);
+}
+
+.confirm__footer {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.confirm__note {
+  text-align: center;
+  font-size: 13px;
+  line-height: 18px;
+  color: var(--ink-muted);
+}
+
+/* Mentors */
+.mentor-card__head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.mentor-card__who {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.mentor-card__name {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 17px;
+  line-height: 22px;
+  font-weight: 700;
+}
+
+.mentor-card__role {
+  font-size: 13px;
+  line-height: 18px;
+  color: var(--ink-muted);
+}
+
+.mentor-card__topic {
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: var(--mango-soft);
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.mentor-card__topic b {
+  color: var(--mango-deep);
+}
+
+.mentor-card__facts {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.mentor-card__facts li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  line-height: 18px;
+  color: var(--ink-muted);
+}

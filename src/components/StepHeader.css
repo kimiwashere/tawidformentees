@@ -1,0 +1,28 @@
+.step-header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.step-header__bar {
+  flex: 1;
+  display: flex;
+  gap: 6px;
+}
+
+.step-header__seg {
+  flex: 1;
+  height: 6px;
+  border-radius: var(--radius-pill);
+  background: var(--line);
+}
+
+.step-header__seg[data-done] {
+  background: var(--sea);
+}
+
+.step-header__count {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink-muted);
+}
