@@ -1,6 +1,6 @@
 import { useEffect } from 'react'
 import type { ReactNode } from 'react'
-import { BrowserRouter, MemoryRouter, Navigate, Route, Routes, useLocation } from 'react-router-dom'
+import { BrowserRouter, HashRouter, MemoryRouter, Navigate, Route, Routes, useLocation } from 'react-router-dom'
 import { OnboardingProvider } from './data/OnboardingProvider'
 import { Article } from './screens/Article'
 import { BrandGuide } from './screens/BrandGuide'
@@ -29,10 +29,15 @@ function ScrollToTop() {
 }
 
 /**
- * Normal builds use real URLs. The hosted prototype (VITE_ROUTER=memory) runs in a
- * sandboxed frame without its own URLs, so it keeps routes in memory; #brand opens the brand guide.
+ * Which router the build uses (VITE_ROUTER):
+ * - default: real URLs (/events), for the dev server or a host with an SPA fallback.
+ * - hash: URLs after a # (/#/events), for GitHub Pages, which has no fallback.
+ * - memory: no URLs, for the claude.ai prototype's sandboxed frame; #brand opens the brand guide.
  */
 function Router({ children }: { children: ReactNode }) {
+  if (import.meta.env.VITE_ROUTER === 'hash') {
+    return <HashRouter>{children}</HashRouter>
+  }
   if (import.meta.env.VITE_ROUTER === 'memory') {
     return <MemoryRouter initialEntries={[window.location.hash === '#brand' ? '/brand' : '/']}>{children}</MemoryRouter>
   }

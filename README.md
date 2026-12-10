@@ -9,6 +9,13 @@ npm run build
 npm run lint
 ```
 
+## Live site (GitHub Pages)
+
+Every push to `main` builds the app and publishes it to https://kimiwashere.github.io/tawidformentees/ (see `.github/workflows/deploy.yml`).
+There, screens sit after a `#`, e.g. `/#/events` or `/#/brand`.
+
+One-time setup: the repo must be public (or on a paid GitHub plan), and Settings → Pages → Source must be **GitHub Actions**.
+
 ## Routes
 
 | Flow | Route |
